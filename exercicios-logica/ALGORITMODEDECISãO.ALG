@@ -1,0 +1,19 @@
+Algoritmo "AlgoritmodeDecisão"
+// Disciplina   : [Lógica de Programação]
+// Professor   : Jailson Costa dos Santos 
+// Descrição   : Demonstrar estrutura de decisão
+// Autor(a)    : Lia Alvarez
+// Data atual  : 30/03/2026
+Var
+// Seção de Declarações das variáveis 
+numero1: inteiro
+
+Inicio
+// Seção de Comandos, procedimento, funções, operadores, etc... 
+escreva("Digite um valor: ")
+leia(numero1)
+se numero1 < 10 entao
+escreval("O número digitado é menor que 10")
+fimse
+
+Fimalgoritmo
